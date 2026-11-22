@@ -75,6 +75,7 @@ tools\ipc.ps1 '{"cmd":"list_jobs"}'
 | `list_vms` | — | ✓ | виртуальные машины Hyper-V |
 | `list_databases` | `source` | | базы сервера для источника `ms_sql`, `postgresql`, `mysql`; заодно проверка подключения (тайм-аут 60 с) |
 | `check_ssh_paths` | `source` | | вход на сервер и наличие путей источника `ssh_files`: `{target, host_key, paths:[{path, ok, dir\|error}]}` |
+| `list_its_configurations` | `username`, `password`, `proxy?`, `insecure_tls?` | | вход на `releases.1c.ru` под учётной записью ИТС и список доступных конфигураций: массив `{group, nick, name, program_name, version}` (тайм-аут 120 с); пароль в ответ не возвращается |
 | `protect` | `secret` | | зашифровать значение DPAPI |
 
 ### Google Drive
